@@ -1,0 +1,287 @@
+/* ===================================
+   FETCH API APP - STYLE
+   =================================== */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+/* NAWIGACJA */
+nav {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.logo {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 30px;
+}
+
+/* KARTY */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.card p {
+    color: #64748b;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* PRZYCISKI */
+button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* INPUT GROUP */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #667eea;
+}
+
+/* WYNIKI */
+.result {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 2px solid #e2e8f0;
+    line-height: 1.8;
+    animation: fadeIn 0.3s ease;
+}
+
+.result.success {
+    background: #f0fdf4;
+    border-color: #10b981;
+}
+
+.result.error {
+    background: #fef2f2;
+    border-color: #ef4444;
+    color: #dc2626;
+}
+
+.result.hidden {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* USER CARD */
+.user-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #667eea;
+}
+
+.user-info h3 {
+    font-size: 20px;
+    color: #1e293b;
+}
+
+.user-info p {
+    color: #64748b;
+    margin: 3px 0;
+    font-size: 14px;
+}
+
+/* CYTAT */
+.quote-text {
+    font-size: 20px;
+    font-style: italic;
+    color: #1e293b;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.quote-author {
+    color: #667eea;
+    font-weight: bold;
+    text-align: right;
+}
+
+/* KRAJ */
+.country-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.country-flag {
+    font-size: 64px;
+}
+
+.country-info h3 {
+    font-size: 22px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.country-info p {
+    color: #64748b;
+    margin: 3px 0;
+    font-size: 14px;
+}
+
+/* POSTY */
+.post-item {
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    margin: 10px 0;
+    border-left: 4px solid #667eea;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.post-item h4 {
+    color: #1e293b;
+    margin-bottom: 8px;
+    text-transform: capitalize;
+}
+
+.post-item p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* LOADER */
+.loader {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    z-index: 1000;
+}
+
+.loader.hidden {
+    display: none;
+}
+
+.spinner {
+    width: 25px;
+    height: 25px;
+    border: 3px solid #e2e8f0;
+    border-top-color: #667eea;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* RESPONSYWNOŚĆ */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    
+    .user-card, .country-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .logo {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fetch API - Dane z Internetu</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-container">
+        <h1 class="logo">🌐 Fetch API</h1>
+        <p class="subtitle">Pobieranie danych z internetu</p>
+      </div>
+    </nav>
+
+    <main class="container">
+      <!-- SEKCJA 1: Losowy użytkownik -->
+      <section class="card" id="users-section">
+        <h2>👤 Losowy Użytkownik</h2>
+        <p>Pobiera dane z <strong>randomuser.me</strong> - prawdziwego API!</p>
+        <button id="fetchUserBtn">Pobierz użytkownika</button>
+        <div id="userResult" class="result hidden"></div>
+      </section>
+
+      <!-- SEKCJA 2: Losowy cytat -->
+      <section class="card" id="quotes-section">
+        <h2>💬 Losowy Cytat</h2>
+        <p>Pobiera cytaty z <strong>api.quotable.io</strong></p>
+        <button id="fetchQuoteBtn">Pobierz cytat</button>
+        <div id="quoteResult" class="result hidden"></div>
+      </section>
+
+      <!-- SEKCJA 3: Informacje o kraju -->
+      <section class="card" id="countries-section">
+        <h2>🌍 Informacje o Kraju</h2>
+        <p>Pobiera dane z <strong>restcountries.com</strong></p>
+        <div class="input-group">
+          <input
+            type="text"
+            id="countryInput"
+            placeholder="Wpisz kraj (np. Poland)"
+          />
+          <button id="fetchCountryBtn">Szukaj</button>
+        </div>
+        <div id="countryResult" class="result hidden"></div>
+      </section>
+
+      <!-- SEKCJA 4: Posty -->
+      <section class="card" id="posts-section">
+        <h2>📝 Posty z API</h2>
+        <p>Pobiera posty z <strong>jsonplaceholder.typicode.com</strong></p>
+        <div class="input-group">
+          <input
+            type="number"
+            id="postCount"
+            placeholder="Ile postów?"
+            min="1"
+            max="10"
+            value="3"
+          />
+          <button id="fetchPostsBtn">Pobierz posty</button>
+        </div>
+        <div id="postsResult" class="result hidden"></div>
+      </section>
+    </main>
+
+    <!-- Globalny loader -->
+    <div id="globalLoader" class="loader hidden">
+      <div class="spinner"></div>
+      <p>Pobieranie danych...</p>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
