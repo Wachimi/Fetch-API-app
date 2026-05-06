@@ -107,7 +107,7 @@ async function fetchRandomQuote() {
     showLoader();
     
     try {
-        const response = await fetch('https://api.quotable.io/random');
+        const response = await fetch('https://dummyjson.com/quotes/random');
         
         if (!response.ok) {
             throw new Error(`HTTP error! status: ${response.status}`);
@@ -115,8 +115,9 @@ async function fetchRandomQuote() {
         
         const quote = await response.json();
         
+        // dummyjson zwraca: { id, quote, author }
         const html = `
-            <p class="quote-text">"${quote.content}"</p>
+            <p class="quote-text">"${quote.quote}"</p>
             <p class="quote-author">— ${quote.author}</p>
         `;
         
